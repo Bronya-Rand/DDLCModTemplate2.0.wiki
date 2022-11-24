@@ -1,22 +1,22 @@
 ## Defining Characters
 
-To define new characters you have two choices on how to define them in `definitions.rpy`
+To define new characters you have two choices on how to define them in `definitions/definitions.rpy`
 
 ### DynamicCharacter()
 DynamicCharacters are meant to be used for characters that are more in-use in the game such as Monika, Sayori, Natsuki, Yuri and MC. Let's break down Sayori to know how to define new characters.
 
-This is Sayori's DynamicCharacter code from `definitions.rpy`
+This is Sayori's DynamicCharacter code from `definitions/definitions.rpy`
 
 ```
     define s = DynamicCharacter('s_name', image='sayori', what_prefix='"', what_suffix='"', ctc="ctc", ctc_position="fixed")
 ```
 
-* `define s` - You are telling DDLC that this is Sayori's Definition for her name, and sprites and the variable to use when Sayori says something, in this case `s` is her dialogue variable.
+* `define s` - You are telling Ren'Py to create a variable named `s` where Sayori's character data will be stored.
 * `s_name` - This is the variable that defines Sayori's name. See **Naming Characters** below on how to name a character name variable.
-* `image='sayori'` - This tells DDLC what sprites Sayori uses that has `sayori` in the name. See **Defining Sprites** on how to define sprites for a character.
-* `what_prefix='"'` & `what_suffix='"'` - This is what symbol DDLC uses for dialogue before and after dialogue is spoken. By default, prefix and suffix are set to `"` which shows in-game as `"Hi."`. Changing it to `*` or any other symbol will show in-game as `*Hi.*`
+* `image='sayori'` - This tells Ren'Py that Sayori uses images with the name `sayori` in the same file. See **Defining Sprites** on how to define sprites for a character.
+* `what_prefix='"'` & `what_suffix='"'` - This is what symbol Ren'Py uses for dialogue before and after dialogue is spoken. By default, prefix and suffix are set to `"` which shows in-game as `"Hi."`. Changing it to `*` or any other symbol will show in-game as `*Hi.*`
 
-`ctc` and `ctc_position` can be ignored as these center the text to the textbox of DDLC.
+`ctc` and `ctc_position` can be ignored as these center the text to the textbox in-game.
 
 In this example I will define a new DynamicCharacter name Sayonika 
 
@@ -41,12 +41,12 @@ Character() has the ability to be used in NVL. NVL is a special type of presenta
 define mcn = Character('Player NVL', kind=nvl, color="#c8c6ff")
 ```
 
-* `kind=nvl` - This tells DDLC that this character is a NVL character and not a ADV or Standard Dialogue Character.
+* `kind=nvl` - This tells Ren'Py that this character is a NVL character and not a ADV or Standard Dialogue Character.
 * `color="#c8c6ff"` - This defines the name color of the person speaking in NVL. You can change this to make separate colors for separate characters in NVL.
 
 ## Naming Characters
 
-To name characters, you can define them in `definitions.rpy`.
+To name characters, you can define them in `definitions/definitions.rpy`.
 In here we will make a new character based off Monika's default name code. Default is what Ren'Py will use every time a new game is made.
 
 ```
